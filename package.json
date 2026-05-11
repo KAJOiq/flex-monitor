@@ -1,6 +1,9 @@
 {
-  "name": "flex-monitor",
-  "version": "1.0.1",
+  "name": "@KAJOiq/flex-monitor",
+  "version": "1.0.2",
+   "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "type": "module",
   "description": "A flexible React monitoring dashboard for URLs, APIs, servers, and logs.",
   "main": "dist/index.js",
