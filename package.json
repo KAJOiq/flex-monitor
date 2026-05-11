@@ -42,7 +42,11 @@
     "recharts": "^2.10.0"
   },
   "repository": {
-    "type": "git",
-    "url": "git+https://github.com/KAJOiq/flex-monitor.git"
+  "type": "git",
+  "url": "https://github.com/KAJOiq/flex-monitor.git"
+  },
+  "homepage": "https://github.com/KAJOiq/flex-monitor#readme",
+  "bugs": {
+    "url": "https://github.com/KAJOiq/flex-monitor/issues"
   }
 }
