@@ -1,0 +1,5 @@
+src/
+rollup.config.js
+node_modules/
+*.log
+.DS_Store
