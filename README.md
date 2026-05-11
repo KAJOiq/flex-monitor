@@ -139,13 +139,3 @@ The dashboard looks best with IBM Plex Sans + IBM Plex Mono. Add to your `index.
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
 ```
 
-## Publishing to npm
-
-```bash
-npm run build      # bundles to /dist
-npm publish        # requires npm login
-```
-
-## License
-
-MIT
