@@ -1,6 +1,6 @@
 {
   "name": "flex-monitor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "A flexible React monitoring dashboard for URLs, APIs, servers, and logs.",
   "main": "dist/index.js",
